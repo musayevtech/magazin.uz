@@ -3,12 +3,12 @@
 **React + Vite + Tailwind CSS v4 + Supabase** asosida yaratilgan zamonaviy onlayn do'kon veb-ilovasi.
 
 ## Havolalar
-- **GitHub:** https://github.com/musayevtech/magazin.uz
-- **Vercel (Live):** https://magazin.vercel.app
+- **GitHub:** [Loyihaga havola](https://github.com/musayevtech/magazin.uz)
+- **Vercel (Live):** [Web saytga havola](https://magazin-six-silk.vercel.app/)
 
 ## Admin kirish ma'lumotlari
-- **Email:** `admin@magazin.uz` *(o'zingiz yaratgan email bilan almashtiring)*
-- **Parol:** `adminparol` *(o'zingiz qo'ygan parol bilan almashtiring)*
+- **Email:** `admin@magazin.uz`
+- **Parol:** `adminparol`
 
 ## Asosiy funksionallik
 - **Homepage:** Supabase'dan yuklangan barcha mahsulotlar ro'yxati, qidiruv va kategoriya filtrlari.
